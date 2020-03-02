@@ -9,3 +9,6 @@ Creating a training dataset:
 * set a directory path in config.json and other parameters if needed
 * for each text file (except for "retour_train.txt") an image with the identical name will be found and bounding boxes saved in the text file are drawn. The pair of images (the original image with bounding boxes drawn and the one with pink pixels) are saved together (concatenated) in another folder
 * check manually quality of your training dataset
+4. Use [TrainingFileExporter](https://github.com/boku-ilen/darknet/tree/master/_DataProcessing/TrainingFileExporter)
+* set a directory path in config.json and other parameters if needed
+* retour_train.txt will be created -> a list of all images in a training dataset
