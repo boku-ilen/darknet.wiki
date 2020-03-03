@@ -1,7 +1,7 @@
 Creating a training dataset:
 1. Create pairs of images using [landscapelab](https://github.com/boku-ilen/landscapelab) and save them in two orders
-* (...)to_train/ -> folder for images used as a training dataset
-* (...)to_extract/ -> folder for images for almost identical images, but objects to be labelled are rendered in an unnatural pink colour
+* (...)to_train/ -> folder for images used as a training dataset, an image name must start with '-1'
+* (...)to_extract/ -> folder for images for almost identical images, but objects to be labelled are rendered in an unnatural pink colour, an identical image name but '2-' instead '-1' 
 2. Use [BboxExtractor](https://github.com/boku-ilen/darknet/tree/master/_DataProcessing/BboxExtractor)
 * set a directory path in config.json to the to_extract folder and other parameters if needed
 * for each image that has any pink object (to_extract folder) a text file with object labels and position of bounding boxes is created (to_train folder)
