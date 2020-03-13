@@ -13,6 +13,6 @@ retour_train.txt in .\data\
 
 5. Test a single image: ./darknet detector test data/retour.data cfg/yolov3-retour.cfg backup/yolov3-retour_best.weights data/retour/validation/1-videoframe--1-1581942578454.png
 
-6 Test a list of images: ./darknet detector test data/retour.data cfg/yolov3-retour.cfg backup/yolov3-retour_best.weights -dont_show -ext_output < data/retour/validation/retour_valid.txt > _list_imgs_results.txt
+6. Test a list of images: ./darknet detector test data/retour.data cfg/yolov3-retour.cfg backup/yolov3-retour_best.weights -dont_show -ext_output < data/retour/validation/retour_valid.txt > _list_imgs_results.txt
 
 
