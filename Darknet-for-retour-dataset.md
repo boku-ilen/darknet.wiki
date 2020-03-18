@@ -4,9 +4,9 @@ Using darknet for retour dataset (default configuration for one class):
 
 2. Add:
 * images for training in `data\retour\training`
-* text-files for training images (for each image and one for the list of images) in .\data\retour\training
+* text-files for training images (for each image and one for the list of images) `in data\retour\training`
 * images for validation in `data\retour\validation`
-* text-files for validation images (for each image and one for the list of images) in .\data\retour\validation
+* text-files for validation images (for each image and one for the list of images) `in data\retour\validation`
 
 3. If needed, change the structure of the neural network (e.g. number of classes, number of filters, max batches)
 
