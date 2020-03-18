@@ -19,6 +19,6 @@ Creating a training dataset:
 * images with their text files will be randomly moved to validation or training folder
 * images for which there is no text file with the same name will stay in the original to_train folder
 
-4. Export list of images to train or to validate using [TrainingFileExporter](https://github.com/boku-ilen/darknet/tree/master/_DataProcessing/TrainingFileExporter)
+5. Export list of images to train or to validate using [TrainingFileExporter](https://github.com/boku-ilen/darknet/tree/master/_DataProcessing/TrainingFileExporter)
 * set a directory path in config.json to the folder with validation or final training dataset, a name of text file which will be created and other parameters if needed
 * a text file will be created -> a list of all images in the folder (for validation or final training dataset), an image name will be saved only if in the same folder there is also a text file with the same name as the image
