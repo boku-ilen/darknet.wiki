@@ -9,7 +9,7 @@ retour_train.txt in .\data\
 
 3. Start training: `./darknet detector train data/retour.data cfg/yolov3-retour.cfg darknet53.conv.74 -map`
 
-4. Continue training with `./darknet detector train data/retour.data cfg/yolov3-retour.cfg backup/yolov3-retour_best.weights`
+4. Continue training with `./darknet detector train data/retour.data cfg/yolov3-retour.cfg backup/yolov3-retour_best.weights -map`
 
 5. Show mAP for chosen weights generated with the training: `./darknet detector map data/retour.data cfg/yolov3-retour.cfg backup/yolov3-retour_best.weights`
 
