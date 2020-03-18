@@ -8,7 +8,7 @@ text-files for training images (for each image and one for the list of images) i
 images for validation in `data\retour\validation`
 text-files for validation images (for each image and one for the list of images) in .\data\retour\validation
 
-3. If needed, change the structure of the neural network (number of classes, number of filters, max batches)
+3. If needed, change the structure of the neural network (e.g. number of classes, number of filters, max batches)
 
 4. For understanding the parameters see: [AlexeyAB/darknet/wiki](https://github.com/AlexeyAB/darknet/wiki/CFG-Parameters-in-the-%5Bnet%5D-section) and [AlexyAB/darknet/how-to-train](https://github.com/boku-ilen/darknet#how-to-train-to-detect-your-custom-objects)
 
