@@ -1,12 +1,12 @@
 Using darknet for retour dataset (default configuration for one class):
 
-1. Change Makefile if needed (default GPU=1 and CUDNN=1) and build. Use Makefile_for_VSC when using the Cluster.
+1. Change Makefile if needed (default GPU=1 and CUDNN=1) and build. Use Makefile_for_VSC when using the Cluster and Makefile_for_local when building locally
 
 2. Add:
-images for training in `data\retour\training`
-text-files for training images (for each image and one for the list of images) in .\data\retour\training
-images for validation in `data\retour\validation`
-text-files for validation images (for each image and one for the list of images) in .\data\retour\validation
+* images for training in `data\retour\training`
+* text-files for training images (for each image and one for the list of images) in .\data\retour\training
+* images for validation in `data\retour\validation`
+* text-files for validation images (for each image and one for the list of images) in .\data\retour\validation
 
 3. If needed, change the structure of the neural network (e.g. number of classes, number of filters, max batches)
 
