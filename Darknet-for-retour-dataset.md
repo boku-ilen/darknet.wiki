@@ -10,7 +10,7 @@ text-files for validation images (for each image and one for the list of images)
 
 3. If needed, change the structure of the neural network (number of classes, number of filters, max batches)
 
-4. for understanding the parameters see: [AlexeyAB/darknet/wiki](https://github.com/AlexeyAB/darknet/wiki/CFG-Parameters-in-the-%5Bnet%5D-section) and [AlexyAB/darknet/how-to-train](https://github.com/boku-ilen/darknet#how-to-train-to-detect-your-custom-objects)
+4. For understanding the parameters see: [AlexeyAB/darknet/wiki](https://github.com/AlexeyAB/darknet/wiki/CFG-Parameters-in-the-%5Bnet%5D-section) and [AlexyAB/darknet/how-to-train](https://github.com/boku-ilen/darknet#how-to-train-to-detect-your-custom-objects)
 
 5. Set paths and number of classes in `data/retour.data`
 
@@ -25,5 +25,3 @@ text-files for validation images (for each image and one for the list of images)
 10. Test a single image: `./darknet detector test data/retour.data cfg/yolov3-retour.cfg backup/yolov3-retour_best.weights data/retour/validation/1-videoframe--1-1581942467057.png`
 
 11. Test a list of images: `./darknet detector test data/retour.data cfg/yolov3-retour.cfg backup/yolov3-retour_best.weights -dont_show -ext_output < data/retour/validation/retour_valid.txt > _list_imgs_results.txt`
-
-
