@@ -6,4 +6,4 @@ This repository consists of two main parts:
 
 2. jupyter notebooks for processing and analysis of viewing direction data (3DOF: yaw, pitch, roll) collected within organized workshops, study, tests of VR glasses etc
 
-* [3 Degrees Of Freedom data analysis](https://github.com/boku-ilen/darknet/wiki/https://github.com/boku-ilen/darknet/wiki/3-Degrees-Of-Freedom-data-analysis)
+* [3 Degrees Of Freedom data analysis](https://github.com/boku-ilen/darknet/wiki/3-Degrees-Of-Freedom-data-analysis)
