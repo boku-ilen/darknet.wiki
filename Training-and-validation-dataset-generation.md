@@ -1,12 +1,19 @@
 Creating a training dataset:
 
-1. Create pairs of images [(see: wiki page)](https://github.com/boku-ilen/darknet/wiki/Pairs-of-images-generation) and save them in two orders
-* (...)to_train/ -> folder for images used as a training dataset, an image name must start with '-1'
-* (...)to_extract/ -> folder for images for almost identical images, but objects to be labelled are rendered in an unnatural pink colour, an identical image name but '2-' instead '-1' 
+1. Create pairs of images [(see: wiki page)](https://github.com/boku-ilen/darknet/wiki/Pairs-of-images-generation) and save them in two orders:
+* e.g. `data/` -> folder for images used for the training, currently an image name must start with '1-'
+* e.g. `supporting_data/` -> folder for images for almost identical images, but objects to be labelled are rendered in an unnatural pink colour, an identical image name but '2-' instead '1-' 
 
-2. Save automatically extracted bounding boxes in text files using [BboxExtractor](https://github.com/boku-ilen/darknet/tree/master/_DataProcessing/BboxExtractor)
-* set a directory path in config.json to the to_extract folder and other parameters if needed
-* for each image that has any pink object (to_extract folder) a text file with object labels and position of bounding boxes is created (to_train folder)
+2. Use [DataSetGenerator](https://github.com/boku-ilen/darknet/tree/master/_DataProcessing) for further steps:
+
+* `python.exe -m DataSetGenerator -h` (or [see config](https://github.com/boku-ilen/darknet/blob/master/_DataProcessing/DataSetGenerator/config.py)) -> see all available arguments and their description
+
+* save automatically extracted bounding boxes in text files: for each supporting image (with any pink object) a text file with object labels and position of bounding boxes will be created (in data folder)
+* `python.exe -m DataSetGenerator create` (+ optional arguments for setting other than default paths etc)
+
+
+
+--old--
 
 3. Draw bounding boxes using [LabelTester](https://github.com/boku-ilen/darknet/tree/master/_DataProcessing/LabelTester)
 * set a directory path in config.json to the to_train folder and other parameters if needed
