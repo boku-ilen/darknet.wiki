@@ -3,6 +3,7 @@ Creating training and validation data sets:
 1. Create pairs of images [(see: wiki page)](https://github.com/boku-ilen/darknet/wiki/Pairs-of-images-generation) and save them in two orders:
 * e.g. `data/` -> folder for images used for the training and validation, currently an image name must start with '1-'
 * e.g. `supporting_data/` -> folder for images for almost identical images, but objects to be labelled are rendered in an unnatural pink colour, an identical image name but '2-' instead '1-' 
+* **if you already have training images and text files (with the darknet format), you can still take use of 4, 5 and 6 points**
 
 2. Use [DataSetGenerator](https://github.com/boku-ilen/darknet/tree/master/_DataProcessing) for further steps:
 
@@ -14,7 +15,7 @@ Creating training and validation data sets:
 * taken arguments (default or set): `--supporting_path`, `--data_path`, `--text_extension`, `--label`, `--hsv_lower`, `--hsv_upper`
 * example: `python.exe -m DataSetGenerator create --data_path _test_data/data/ --hsv_lower 148 255 180`
 
-4. `python.exe -m DataSetGenerator test` -> saves concatenated images: images for training or validation with drawn bounding boxes and supporting images. The quality of your training data set should be checked manually by looking at concatenated images with drawn bounding boxes (some improvements will be implemented). If you want to remove any image from the training dataset, make sure to remove a text file with the same name from `data/`folder. The image can remain in `data/` folder since an image without the text file will be skipped. Remove the image from `supporting_data/`, if you don't want to use it in the future.
+4. `python.exe -m DataSetGenerator test` -> saves concatenated images: images for training or validation with drawn bounding boxes and supporting images. If supporting images are not available, only single images with bounding boxes will be saved. The quality of your training data set should be checked manually by looking at concatenated images with drawn bounding boxes (some improvements will be implemented). If you want to remove any image from the training dataset, make sure to remove a text file with the same name from `data/`folder. The image can remain in `data/` folder since an image without the text file will be skipped. Remove the image from `supporting_data/` if you don't want to use it in the future.
 * taken arguments (default or set): `--supporting_path`, `--data_path`, `--concatenation_path`, `--image_extension`, `--text_extension`
 * example: `python.exe -m DataSetGenerator test --concatenation_path _test_data/concat --image_extension .png`
 
