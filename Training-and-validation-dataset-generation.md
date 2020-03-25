@@ -1,4 +1,4 @@
-Creating a training dataset:
+Creating training and validation data sets:
 
 1. Create pairs of images [(see: wiki page)](https://github.com/boku-ilen/darknet/wiki/Pairs-of-images-generation) and save them in two orders:
 * e.g. `data/` -> folder for images used for the training and validation, currently an image name must start with '1-'
