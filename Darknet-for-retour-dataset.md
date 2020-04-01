@@ -25,3 +25,8 @@ Using darknet for retour dataset (default configuration for one class):
 10. Test a single image: `./darknet detector test data/retour.data cfg/yolov3-retour.cfg backup/yolov3-retour_best.weights data/retour/validation/1-videoframe--1-1581942467057.png`
 
 11. Test a list of images: `./darknet detector test data/retour.data cfg/yolov3-retour.cfg backup/yolov3-retour_best.weights -dont_show -ext_output < data/retour/validation/retour_valid.txt > _list_imgs_results.txt`
+
+12. Notes:
+* with the original repo each image was saved with the name "prediction". See [changes in source code](https://github.com/boku-ilen/darknet/commit/1f42fb78fee8e3e6d22109ec8b7133ca9a809fc5) which enabled saving images with their original names
+
+* if getting an error loading a list of images to predict and txt file was created on windows, run `dos2unix textfilename.txt` to convert the file into unix format (especially to remove ^M which may cause problems)
