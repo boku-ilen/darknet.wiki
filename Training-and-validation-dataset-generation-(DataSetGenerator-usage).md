@@ -7,7 +7,7 @@ Creating training and validation data sets:
 
 2. Use [DataSetGenerator](https://github.com/boku-ilen/darknet/tree/master/_DataProcessing) for further steps:
 
-* `python.exe -m DataSetGenerator -h` -> see all available arguments and their description
+* `python.exe -m DataSetGenerator -h` -> see all available arguments, their description and shortcuts!
 * set your paths and other configurations in [config](https://github.com/boku-ilen/darknet/blob/master/_DataProcessing/DataSetGenerator/config.py) or use needed arguments when starting a program from command line
 * four available commands are described in the following points
 
