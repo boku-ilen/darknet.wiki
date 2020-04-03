@@ -20,8 +20,10 @@ Using darknet for retour dataset (default configuration for one class):
 
 8. Continue training with `./darknet detector train data/retour.data cfg/yolov3-retour.cfg backup/yolov3-retour_best.weights -map`
 
-9. Calculate validation set mAP for chosen weights generated with the training: `./darknet detector map data/retour.data cfg/yolov3-retour.cfg backup/yolov3-retour_best.weights`
-* for generating test or training set mAP change `retour.data` file, so that `valid = data/retour/test/retour_test.txt` or `valid = data/retour/training/retour_train.txt`
+9. Calculate validation set mAP for chosen weights generated while training: `./darknet detector map data/retour.data cfg/yolov3-retour.cfg backup/yolov3-retour_best.weights`
+* validation set mAP is also showed in the training output (for each saved weights)
+* for generating test or training set mAP change `retour.data` file, so that `valid = data/retour/test/retour_test.txt` or `valid = data/retour/training/retour_train.txt` and run the command above
+* make sure to use validation set in `retour.data` file when training again
 
 10. Test a single image: `./darknet detector test data/retour.data cfg/yolov3-retour.cfg backup/yolov3-retour_best.weights data/retour/validation/1-videoframe--1-1581942467057.png`
 
