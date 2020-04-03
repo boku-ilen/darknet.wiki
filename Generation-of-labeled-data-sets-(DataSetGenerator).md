@@ -1,4 +1,4 @@
-Creating training and validation data sets:
+Generation of labeled data sets:
 
 1. Create pairs of images [(see: wiki page)](https://github.com/boku-ilen/darknet/wiki/Pairs-of-images-generation) and save them in two orders:
 * e.g. `data/` -> folder for images used for the training and validation, currently an image name must start with '1-'
@@ -22,6 +22,7 @@ Creating training and validation data sets:
 5. `python.exe -m DataSetGenerator split` -> randomly moves images and text files from `data/` into two folders: for training (default 80%) and validation data (default 20%). If a text file for the image is missing (or the other way), the image remains in the original folder
 * taken arguments (default or set): `--data_path`, `--training_data_path`, `--validation_data_path`, `--image_extension`, `--text_extension`, `--validation_split`
 * example: `python.exe -m DataSetGenerator split --validation_split 0.25`
+* if you need also a test data set, split data twice, e.g. first: 100% into 70/30% (0.3) and than 30% into 15/15% (0.5) to achieve 70% training, 15% validation and 15% test data 
 
 6. `python.exe -m DataSetGenerator export` -> creates a text file (`--export_filename`) with the list of all paths to images which should be used for training or validation (choose a data set with `--export_data_set`). An image name will be saved only if in the same folder there is also a text file with the same name as the image. Images paths (`--export_path`) must not be the same as local, they should fit to the darknet structure
 * taken arguments (default or set): `--training_data_path`, `--validation_data_path`, `--image_extension`, `--text_extension`, `--export_filename`, `--export_path`, `--export_data_set`
