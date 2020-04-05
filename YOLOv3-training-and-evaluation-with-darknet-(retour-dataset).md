@@ -21,7 +21,7 @@ YOLOv3 training and evaluation with darknet (default configuration for one class
 8. Continue training with `./darknet detector train data/retour.data cfg/yolov3-retour.cfg backup/yolov3-retour_best.weights -map`
 
 9. Calculate validation set mAP for chosen weights generated while training: `./darknet detector map data/retour.data cfg/yolov3-retour.cfg backup/yolov3-retour_best.weights`
-* validation set mAP is also showed in the training output (for each saved weights)
+* when using -map, validation set mAP is also showed in the training output (for each `max(4 epochs, 100 iterations)` iterations)
 * for generating test or training set mAP change `retour.data` file, so that `valid = data/retour/test/retour_test.txt` or `valid = data/retour/training/retour_train.txt` and run the command above
 * make sure to use validation set in `retour.data` file when training again
 
