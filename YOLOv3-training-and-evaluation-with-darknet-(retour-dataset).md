@@ -16,9 +16,9 @@ YOLOv3 training and evaluation with darknet (default configuration for one class
 
 6. Set labels in `data/retour.name`, each label in a new line
 
-7. Start training: `./darknet detector train data/retour.data cfg/yolov3-retour.cfg darknet53.conv.74`
+7. Start training: `./darknet detector train data/retour.data cfg/yolov3-retour.cfg darknet53.conv.74 -map`
 
-8. Continue training with `./darknet detector train data/retour.data cfg/yolov3-retour.cfg backup/yolov3-retour_best.weights`
+8. Continue training with `./darknet detector train data/retour.data cfg/yolov3-retour.cfg backup/yolov3-retour_best.weights -map`
 
 9. Calculate validation set mAP for chosen weights generated while training: `./darknet detector map data/retour.data cfg/yolov3-retour.cfg backup/yolov3-retour_best.weights`
 * validation set mAP is also showed in the training output (for each saved weights)
