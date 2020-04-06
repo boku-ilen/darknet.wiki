@@ -1,6 +1,6 @@
 YOLOv3 training and evaluation with darknet (default configuration for one class):
 
-1. Change Makefile if needed (default GPU=1 and CUDNN=1) and build. Use Makefile_for_VSC when using the Cluster and Makefile_for_local when building locally. Optionally OPENCV=1 could be used for automated creation of graphs: mAP for validation data and loss for training data, but see [issue #30](https://github.com/boku-ilen/darknet/issues/30). For using VSC for this project see: [VSC quick start](https://github.com/boku-ilen/darknet/wiki/VSC-quick-start).
+1. Change Makefile if needed (default GPU=1 and CUDNN=1) and build. Use Makefile_for_VSC when using the Cluster and Makefile_for_local when building locally. Optionally OPENCV=1 could be used for automated creation of graphs: mAP for validation data and loss for training data, but see [issue #30](https://github.com/boku-ilen/darknet/issues/30). For using VSC for this project see: [VSC quick start](https://github.com/boku-ilen/darknet/wiki/VSC-quick-start). If compiling locally, consider redirecting the command output to a text file.
 
 2. Add:
 * images for training in `data\retour\training`
