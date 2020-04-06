@@ -7,6 +7,8 @@ YOLOv3 training and evaluation with darknet (default configuration for one class
 * text-files for training images (for each image and one for the list of images) `in data\retour\training`
 * images for validation in `data\retour\validation`
 * text-files for validation images (for each image and one for the list of images) `in data\retour\validation`
+* if needed, images for test `data\retour\test`
+* text-files for test images (for each image and one for the list of images) `in data\retour\test`
 
 3. If needed, change the structure of the neural network (e.g. number of classes, number of filters, max batches)
 
