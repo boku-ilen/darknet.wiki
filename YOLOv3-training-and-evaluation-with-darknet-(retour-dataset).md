@@ -1,16 +1,16 @@
-YOLOv3 training and evaluation with darknet (default configuration for one class):
+YOLOv3 training and evaluation with darknet on Linux (default configuration for one class):
 
 1. Change Makefile if needed (default GPU=1 and CUDNN=1) and build. Use Makefile_for_VSC when using the Cluster and Makefile_for_local when building locally. Optionally OPENCV=1 could be used for automated creation of graphs: mAP for validation data and loss for training data, but see [issue #30](https://github.com/boku-ilen/darknet/issues/30). For using VSC for this project see: [VSC quick start](https://github.com/boku-ilen/darknet/wiki/VSC-quick-start). If compiling locally, consider redirecting the command output to a text file.
 
 2. Add:
-* images for training in `data\retour\training`
-* text-files for training images (for each image and one for the list of images) `in data\retour\training`
-* images for validation in `data\retour\validation`
-* text-files for validation images (for each image and one for the list of images) `in data\retour\validation`
-* if needed, images for test `data\retour\test`
-* text-files for test images (for each image and one for the list of images) `in data\retour\test`
+* images for training in `data/retour/training`
+* text-files for training images (for each image and one for the list of images) `in data/retour/training`
+* images for validation in `data/retour/validation`
+* text-files for validation images (for each image and one for the list of images) `in data/retour/validation`
+* if needed, images for test `data/retour/test`
+* text-files for test images (for each image and one for the list of images) `in data/retour/test`
 
-3. If needed, change the structure of the neural network (e.g. number of classes, number of filters, max batches)
+3. If needed, change the structure of the neural network `in cfg/yolov3-retour.cfg` (e.g. number of classes, number of filters, max batches)
 
 4. For understanding the parameters see: [AlexeyAB/darknet/wiki](https://github.com/AlexeyAB/darknet/wiki/CFG-Parameters-in-the-%5Bnet%5D-section) and [AlexyAB/darknet/how-to-train](https://github.com/boku-ilen/darknet#how-to-train-to-detect-your-custom-objects)
 
@@ -25,7 +25,7 @@ YOLOv3 training and evaluation with darknet (default configuration for one class
 9. Continue training with `./darknet detector train data/retour.data cfg/yolov3-retour.cfg backup/yolov3-retour_best.weights -map`
 
 10. Calculate validation set mAP for chosen weights generated while training: `./darknet detector map data/retour.data cfg/yolov3-retour.cfg backup/yolov3-retour_best.weights`
-* when using -map, validation set mAP is also showed in the training output (for every `max(4 epochs, 100 iterations)` iterations)
+* when using -map, validation set mAP is also showed in the training output (for every 100 iterations)
 * weight are saved at least every 1000 iterations and additionally: best, last and final weights (can be generated as often as mAP for validation set - see above)
 * for generating test or training set mAP change `retour.data` file, so that `valid = data/retour/test/retour_test.txt` or `valid = data/retour/training/retour_train.txt` and run the command above
 * make sure to use validation set in `retour.data` file when training again
